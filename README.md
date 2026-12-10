@@ -249,25 +249,25 @@ Arguments:
 We can flatten the layers of container images to make sure there isn't a single huge layer when your image gets published.
 This does not make your image faster to download, just provides better resumability.
 
-#### `just ostree-rechunk`
+#### `just rechunk`
+Rechunks the existing Image with [chunkah](https://github.com/coreos/chunkah).
+
+```bash
+just rechunk $target_image $tag
+```
+
+#### `just ostree-rechunk` (legacy)
 Rechunks the existing Image with [rpm-ostree](https://coreos.github.io/rpm-ostree/build-chunked-oci/)
 
 ```bash
 just ostree-rechunk $target_image $tag
 ```
 
-#### `just rechunk`
-Rechunks the existing Image with [chunkah](https://github.com/coreos/chunkah), this is probably gonna be the default here at some point, try it out, it's cool.
-
-```bash
-just rechunk $target_image $tag
-```
-
 ### Switching to the locally built image for testing
 
 The image has to be in the containers-storage owned by root, to be able to rebase to it, see the `_rootful_load_image` recipe.
 
-`sudo just build` and `sudo just ostree-rechunk` builds directly as root and allows you to skip the transfer to the root containers-storage.
+`sudo just build` and `sudo just rechunk` builds directly as root and allows you to skip the transfer to the root containers-storage.
 
 You can rebase to all the images that are in your containers-storage:
 
