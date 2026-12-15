@@ -88,7 +88,8 @@ For a base image, you can choose any of the Universal Blue images or start from 
 - Bazzite: `ghcr.io/ublue-os/bazzite:stable`
 - Aurora: `ghcr.io/ublue-os/aurora:stable`
 - Bluefin: `ghcr.io/ublue-os/bluefin:stable`
-- Universal Blue Base: `ghcr.io/ublue-os/base-main:latest`
+- Universal Blue Silverblue: `ghcr.io/ublue-os/silverblue-main:latest`
+- Universal Blue Kinoite: `ghcr.io/ublue-os/kinoite-main:latest`
 - Fedora: `quay.io/fedora/fedora-bootc:44`
 
 You can find more Universal Blue images on the [packages page](https://github.com/orgs/ublue-os/packages).
